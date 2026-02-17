@@ -1,307 +1,367 @@
 export const clinic = {
-  // === IDENTIDAD ===
-  name: "Centro Estética CyM",
-  logo: "/images/logo.jpg" as string | null,
-  tagline: "Tu Centro de Belleza en Puertollano",
-  description: "Centro Estética CyM es un centro de belleza integral en Puertollano especializado en micropigmentación, microblading, depilación láser y tratamientos faciales. Profesionales cualificados para realzar tu belleza natural.",
-
-  // === PALETA (Elegante/Spa) ===
+  name: "Construcciones y Reformas CMC",
+  logo: "/images/logo.png",
+  tagline: "Reformas integrales en Alicante con garantía total",
+  description: "Construcciones y Reformas CMC es tu empresa de confianza en Alicante para reformas integrales, construcción y servicios del hogar. Con 5 estrellas en Google y 40 reseñas, nos especializamos en reformas completas de viviendas, coordinando todos los profesionales necesarios: albañilería, fontanería, electricidad, carpintería y pladur. Luis y su equipo te acompañan desde el diseño hasta la entrega final, cumpliendo plazos y resolviendo imprevistos con agilidad.",
   colors: {
-    primary: "#C9A86C",      // Dorado elegante
-    secondary: "#2D2D2D",    // Gris sofisticado
-    accent: "#D4A574",       // Rosa champán
-    neutral: "#FAF8F5",      // Crema cálido
+    primary: "#e15962",
+    secondary: "#441b1d",
+    accent: "#dab6bd",
+    neutral: "#fdf2f2"
   },
-
-  // === CONTACTO ===
-  phone: "629 61 04 71",
-  whatsapp: "+34629610471",
-  whatsappMessage: "Hola, me gustaría solicitar información sobre vuestros tratamientos de estética.",
-  email: "info@esteticacym.es",
-
-  // === UBICACIÓN ===
+  phone: "637 89 43 55",
+  whatsapp: "+34637894355",
+  whatsappMessage: "Hola, me gustaría solicitar presupuesto para un trabajo en mi domicilio.",
+  email: "",
   address: {
-    street: "C. Numancia, 40",
-    city: "Puertollano",
-    province: "Ciudad Real",
-    postalCode: "13500",
-    country: "España",
+    street: "C. la Merced, 6, 03600 Elda, Alicante, España",
+    city: "Alicante",
+    province: "Toledo",
+    postalCode: "03600",
+    country: "España"
   },
-  googleMapsUrl: "https://maps.google.com/?q=C.+Numancia+40+Puertollano",
-  googleMapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3144.5!2d-4.1078!3d38.6872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6d1f1a8a8a8a8a%3A0x0!2sC.+Numancia%2C+40%2C+13500+Puertollano!5e0!3m2!1ses!2ses!4v1",
-  coordinates: { lat: 38.6872, lng: -4.1078 },
-
-  // === HORARIOS ===
+  googleMapsUrl: "https://maps.google.com/?cid=11317434916213070456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  googleMapsEmbed: "https://maps.google.com/maps?q=Construcciones%20y%20Reformas%20CMC%20%4038.4776%2C-0.802389&z=16&output=embed",
+  coordinates: {
+    lat: 38.4776,
+    lng: -0.802389
+  },
   schedule: [
-    { days: "Lunes - Viernes", hours: "10:00 - 20:00" },
-    { days: "Sábado", hours: "Cerrado" },
-    { days: "Domingo", hours: "Cerrado" },
+    {
+      days: "lunes - viernes",
+      hours: "8:00–16:00"
+    },
+    {
+      days: "sábado - domingo",
+      hours: "Cerrado"
+    }
   ],
-
-  // === REDES SOCIALES ===
   social: {
-    instagram: "https://www.instagram.com/centrodeesteticacym/",
-    facebook: "https://www.facebook.com/centrodeesteticacym/",
-    linkedin: null as string | null,
-    tiktok: null as string | null,
+    instagram: null,
+    facebook: null,
+    linkedin: null,
+    tiktok: null
   },
-
-  // === RESEÑAS GOOGLE ===
   reviews: {
-    rating: 4.7,
-    count: 190,
-    url: "#",
+    rating: 5,
+    count: 40,
+    url: "https://maps.google.com/?cid=11317434916213070456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     featured: [
       {
-        author: "Eva León",
+        author: "rivesmiguel",
         rating: 5,
-        text: "Increíble trabajo de micropigmentación. El resultado es muy natural y el trato inmejorable. Sin duda volveré para más tratamientos.",
-        date: "hace 2 semanas",
+        text: "Luis es un profesional serio, resolutivo y que ayuda durante todo el proceso de la reforma. En mi caso fue una reforma integral en Sax en la que fueron surgiendo imprevistos (la casa era muy antigua) que resolvió con agilidad y aportando soluciones efectivas.\n\nAdemás, fue muy importante la ayuda de Ana para decidir la distribución final. Y Luis también me ayudó mucho con la elección de los materiales.\n\nPor otro lado, Luis coordinó a la perfección todos los profesionales que intervinieron en la reforma (fontanero, carpintero, electricista,  ventanas…) y además siguió atendiéndome una vez finalizada la obra.\n\nEn cuanto a los plazos, cumplió con las fechas que habíamos acordado desde el principio.\n\nPor experiencia propia, lo recomiendo totalmente para hacer la reforma de vuestra casa.",
+        date: "Hace 8 meses"
       },
       {
-        author: "Javier Padilla",
+        author: "Juan Ruiz",
         rating: 5,
-        text: "Excelente profesionalidad en todos los tratamientos. Las instalaciones son muy modernas y el ambiente muy relajante.",
-        date: "hace 1 mes",
+        text: "Queremos dar las gracias a Luis y a todo su equipo (en especial a Alejandro, por su gran trabajo con el pladur) por haber llevado a cabo la reforma de nuestra casa y haberse implicado tanto con el proyecto.\nNos gustaria resaltar de Cmc que es una empresa que comprenden tus necesidades desde el comienzo y saben asesorarte sobre la manera más adecuada y rentable de llevarlas a cabo.\nSi surge algún contratiempo lo saben resolver de forma rápida y eficaz, minimizando el problema.\nPara nuestra tranquilidad, cumplen en la forma y tiempo que en un principio acuerdas con ellos.\nMuchas gracias por ayudarnos en todo lo que  hemos necesitado.\nSin duda, los recomendamos 100%!!!!",
+        date: "Hace 6 meses"
       },
       {
-        author: "Melanie Ponce",
+        author: "Pedro javier Del valle moreno",
         rating: 5,
-        text: "Me encantó el resultado del microblading. Quedé muy satisfecha con el trabajo realizado. Muy recomendable.",
-        date: "hace 1 mes",
+        text: "Estoy encantado con el trabajo que hizo\nConstrucciones CMC en la reforma de mi casa. Desde el primer día me transmitieron confianza y se notó que saben lo que hacen. Cumplieron los tiempos, cuidaron cada detalle y siempre estuvieron pendientes de mis dudas y sugerencias.\nLo que más valoro es que todo quedó tal y como lo había imaginado, incluso mejor en algunos aspectos gracias a sus recomendaciones. El equipo es serio, responsable y muy profesional, algo que da mucha tranquilidad en una obra de este tipo.\nSin duda, volvería a contar con ellos y los recomiendo al 100%.",
+        date: "Hace 4 meses"
       },
       {
-        author: "María Teresa Salguero",
+        author: "Luisa Guardiola sanchez",
         rating: 5,
-        text: "El mejor centro de estética de Puertollano. Tratamientos de calidad y atención personalizada. Volveré seguro.",
-        date: "hace 2 meses",
+        text: "Nuestra experiencia con este equipo de profesionales ha sido excepcional.Ha sido una reforma integral de una casa planta baja antigua con alguna sorpresa e imprevistos. Luis ha estado siempre muy resolutivo aconsejandonos y asesorando en todo momento.Muy cariñoso y cercano.Muy profesional y serio cumpliendo también con los tiempos pactados.Agradecer también a Ana de Avibeva su trabajo ,nos ayudó mucho la distribución ideal para nosotros , según nuestras necesidades.Luis muchas gracias por todo . Felicidades a todos el equipo.Os recomendaré SIEMPRE.",
+        date: "Hace 7 meses"
       },
-    ],
+      {
+        author: "ISMAEL GONZÁLEZ PAVÍA",
+        rating: 5,
+        text: "Me hicieron la reforma del box y la verdad que quedó todo super bien y fueron muy rápidos\nMuy contento con el trato recibido\nSuper buenos profesionales\nLos recomiendo 100 por 100",
+        date: "Hace 3 meses"
+      }
+    ]
   },
-
-  // === SERVICIOS ===
   services: [
     {
-      id: "micropigmentacion",
-      name: "Micropigmentación",
-      description: "Técnica avanzada de maquillaje semipermanente para cejas, labios y ojos. Resultados naturales y duraderos que realzan tu belleza.",
-      benefits: ["Resultados naturales", "Larga duración", "Mínimo mantenimiento"],
-      icon: "Sparkles",
+      id: "reformas-integrales",
+      name: "Reformas Integrales",
+      description: "Transformamos tu vivienda completa con gestión total del proyecto. Nos encargamos de todo: diseño, permisos, coordinación de oficios y acabados finales. Luis coordina personalmente a todos los profesionales y Ana te ayuda con la distribución ideal según tus necesidades. Perfecto para casas antiguas con imprevistos.",
+      benefits: [
+        "Coordinación completa de todos los oficios",
+        "Asesoramiento en distribución y materiales",
+        "Cumplimiento estricto de plazos acordados"
+      ],
+      icon: "Hammer"
     },
     {
-      id: "microblading",
-      name: "Microblading de Cejas",
-      description: "Técnica pelo a pelo para cejas perfectamente definidas. Efecto hiperrealista que simula el vello natural.",
-      benefits: ["Efecto pelo a pelo", "Cejas definidas", "Aspecto natural"],
-      icon: "Feather",
+      id: "albanileria-pladur",
+      name: "Albañilería y Pladur",
+      description: "Trabajos de albañilería tradicional y sistemas de pladur para tabiques, techos y trasdosados. Nuestro especialista Alejandro es experto en pladur, creando espacios funcionales con acabados impecables. Resolvemos problemas estructurales en casas antiguas con soluciones efectivas y duraderas.",
+      benefits: [
+        "Especialista Alejandro con gran experiencia",
+        "Soluciones para casas antiguas",
+        "Acabados profesionales garantizados"
+      ],
+      icon: "Hammer"
     },
     {
-      id: "depilacion-laser",
-      name: "Depilación Láser",
-      description: "Eliminación definitiva del vello con tecnología láser de última generación. Tratamientos seguros y efectivos.",
-      benefits: ["Resultados permanentes", "Sin dolor", "Piel suave"],
-      icon: "Zap",
+      id: "fontaneria",
+      name: "Fontanería",
+      description: "Instalaciones completas de fontanería, reparación de fugas, cambio de tuberías y renovación de baños. Trabajamos con materiales de calidad y coordinamos la instalación con el resto de la reforma. Solucionamos imprevistos de fontanería en casas antiguas con rapidez y eficacia.",
+      benefits: [
+        "Instalaciones con materiales de calidad",
+        "Resolución rápida de imprevistos",
+        "Coordinación perfecta con otros oficios"
+      ],
+      icon: "Droplet"
     },
     {
-      id: "tratamientos-faciales",
-      name: "Tratamientos Faciales",
-      description: "Cuidados personalizados para cada tipo de piel. Hidratación profunda, antiedad y luminosidad para un rostro radiante.",
-      benefits: ["Piel rejuvenecida", "Hidratación profunda", "Luminosidad"],
-      icon: "Flower2",
+      id: "electricidad",
+      name: "Electricidad",
+      description: "Instalaciones eléctricas completas, renovación de cuadros eléctricos, iluminación y domótica. Cumplimos normativa vigente y entregamos boletines. Nuestro electricista trabaja coordinado con el resto del equipo para que tu reforma avance sin retrasos ni problemas.",
+      benefits: [
+        "Instalaciones con normativa actualizada",
+        "Boletines eléctricos incluidos",
+        "Perfecta coordinación en la reforma"
+      ],
+      icon: "Zap"
     },
     {
-      id: "tratamientos-corporales",
-      name: "Tratamientos Corporales",
-      description: "Tratamientos reductores, reafirmantes y anticelulíticos. Moldea tu silueta con las técnicas más avanzadas.",
-      benefits: ["Reduce centímetros", "Reafirma la piel", "Elimina celulitis"],
-      icon: "Heart",
+      id: "carpinteria",
+      name: "Carpintería",
+      description: "Instalación de puertas, armarios empotrados, tarima y carpintería a medida. Coordinamos con carpinteros especializados que trabajan integrados en tu reforma. Te asesoramos en la elección de materiales y acabados que mejor se adapten a tu estilo y presupuesto.",
+      benefits: [
+        "Carpinteros coordinados en tu reforma",
+        "Asesoramiento en materiales",
+        "Acabados personalizados"
+      ],
+      icon: "Hammer"
     },
     {
-      id: "manicura-pedicura",
-      name: "Manicura y Pedicura",
-      description: "Cuidado completo de manos y pies con esmaltes de alta calidad. Uñas perfectas con diseños personalizados.",
-      benefits: ["Uñas perfectas", "Manos cuidadas", "Diseños exclusivos"],
-      icon: "Hand",
+      id: "ventanas",
+      name: "Ventanas y Cerramientos",
+      description: "Instalación de ventanas de PVC, aluminio y cerramientos completos. Mejora el aislamiento térmico y acústico de tu hogar. Coordinamos la instalación dentro de tu reforma integral para optimizar tiempos y garantizar un acabado perfecto con el resto de los trabajos.",
+      benefits: [
+        "Mejora de aislamiento térmico",
+        "Instalación coordinada",
+        "Ventanas de máxima calidad"
+      ],
+      icon: "Wind"
     },
     {
-      id: "extensiones-pestanas",
-      name: "Extensiones de Pestañas",
-      description: "Mirada impactante con extensiones de pestañas pelo a pelo. Efecto natural o dramático según tu preferencia.",
-      benefits: ["Mirada intensa", "Efecto natural", "Sin máscara"],
-      icon: "Eye",
+      id: "pintura-decoracion",
+      name: "Pintura y Decoración",
+      description: "Pintura interior y exterior, tratamiento de paredes y acabados decorativos. Preparamos superficies, eliminamos humedades y aplicamos las mejores pinturas del mercado. Te asesoramos en colores y acabados para conseguir el ambiente que deseas en tu hogar renovado.",
+      benefits: [
+        "Preparación profesional de superficies",
+        "Asesoramiento en colores y acabados",
+        "Pinturas de máxima calidad"
+      ],
+      icon: "Paintbrush"
     },
     {
-      id: "maquillaje-profesional",
-      name: "Maquillaje Profesional",
-      description: "Maquillaje para eventos especiales, novias y sesiones fotográficas. Realza tu belleza para cada ocasión.",
-      benefits: ["Look personalizado", "Alta duración", "Acabado profesional"],
-      icon: "Palette",
-    },
+      id: "reformas-banos",
+      name: "Reformas de Baños",
+      description: "Renovación completa de baños incluyendo alicatado, fontanería, electricidad y sanitarios. Desde baños pequeños hasta boxes completos. Te ayudamos a elegir materiales, optimizar el espacio y crear un baño funcional y moderno. Trabajos rápidos con acabados impecables.",
+      benefits: [
+        "Renovación completa llave en mano",
+        "Optimización de espacios",
+        "Trabajos rápidos y limpios"
+      ],
+      icon: "Droplet"
+    }
   ],
-
-  // === PROCESO ===
   process: [
     {
       step: 1,
-      title: "Contacta",
-      description: "Solicita tu cita de consulta inicial por teléfono o WhatsApp",
+      title: "Contacto y visita",
+      description: "Llama al 637 89 43 55 y cuéntanos tu proyecto. Luis se desplaza a tu vivienda para conocer tus necesidades, tomar medidas y entender qué quieres conseguir con tu reforma."
     },
     {
       step: 2,
-      title: "Consulta",
-      description: "Analizamos tus necesidades y diseñamos el tratamiento ideal para ti",
+      title: "Diseño y presupuesto",
+      description: "Ana te ayuda con la distribución ideal según tus necesidades y Luis te asesora en la elección de materiales. Te entregamos un presupuesto cerrado y detallado con plazos de ejecución definidos desde el principio."
     },
     {
       step: 3,
-      title: "Tratamiento",
-      description: "Realizamos el tratamiento con las técnicas más avanzadas y productos de calidad",
+      title: "Ejecución coordinada",
+      description: "Luis coordina personalmente a todos los profesionales: albañilería, fontanería, electricidad, carpintería, ventanas y pintura. Resolvemos imprevistos con agilidad y te mantenemos informado del avance diario de tu reforma."
     },
     {
       step: 4,
-      title: "Resultados",
-      description: "Disfruta de resultados espectaculares y un seguimiento personalizado",
-    },
+      title: "Entrega y seguimiento",
+      description: "Entregamos tu reforma en el plazo acordado, con limpieza final incluida. Luis sigue atendiéndote después de finalizada la obra para cualquier duda o ajuste que necesites. Garantía y tranquilidad total."
+    }
   ],
-
-  // === POR QUÉ ELEGIRNOS ===
   whyUs: [
     {
-      title: "Especialistas en Micropigmentación",
-      description: "Técnicas avanzadas de micropigmentación y microblading con resultados naturales y duraderos",
-      icon: "Award",
+      title: "5 estrellas en Google con 40 reseñas",
+      description: "Nuestros clientes nos valoran con la máxima puntuación en Google. Destacan nuestra seriedad, profesionalidad, cumplimiento de plazos y capacidad para resolver imprevistos. Nos recomiendan al 100% por el trato cercano y los resultados que superan expectativas.",
+      icon: "Award"
     },
     {
-      title: "Tecnología de Vanguardia",
-      description: "Equipos de última generación para tratamientos más efectivos y seguros",
-      icon: "Cpu",
+      title: "Coordinación total de tu reforma",
+      description: "Luis coordina personalmente a todos los profesionales: albañilería, fontanería, electricidad, carpintería, ventanas y pintura. Tú solo tratas con nosotros y nosotros garantizamos que todo funcione perfectamente sincronizado. Especialistas como Alejandro en pladur forman parte de nuestro equipo de confianza.",
+      icon: "Users"
     },
     {
-      title: "Atención Personalizada",
-      description: "Cada clienta recibe un tratamiento único adaptado a sus necesidades y deseos",
-      icon: "UserCheck",
+      title: "Asesoramiento experto en todo el proceso",
+      description: "Ana te ayuda a diseñar la distribución ideal según tus necesidades y Luis te asesora en la elección de materiales, acabados y soluciones técnicas. No estás solo en las decisiones: te acompañamos y orientamos para que tu reforma sea exactamente como la imaginaste, o incluso mejor.",
+      icon: "CheckCircle"
     },
     {
-      title: "Valoración 4.7 Estrellas",
-      description: "190 clientas satisfechas nos avalan con excelentes valoraciones en Google",
-      icon: "Star",
-    },
+      title: "Cumplimos plazos y resolvemos imprevistos",
+      description: "Acordamos contigo fechas realistas desde el principio y las cumplimos. Si surge algún imprevisto, especialmente en casas antiguas, Luis lo resuelve con agilidad aportando soluciones efectivas. Además, seguimos atendiéndote después de finalizada la obra para tu total tranquilidad.",
+      icon: "Clock"
+    }
   ],
-
-  // === EQUIPO ===
   team: [
     {
-      name: "Centro Estética CyM",
-      role: "Especialistas en Micropigmentación",
+      name: "Luis",
+      role: "Director y Coordinador de Reformas",
       image: "/images/team/placeholder.jpg",
-      bio: "Profesionales apasionadas por la belleza y el cuidado personal. Con años de experiencia en micropigmentación, microblading y tratamientos estéticos, nos dedicamos a realzar la belleza natural de cada clienta.",
+      bio: "Profesionales del hogar comprometidos con la calidad. En Construcciones y Reformas CMC resolvemos cualquier problema de tu casa con rapidez, garantía y precios justos."
     },
+    {
+      name: "Ana",
+      role: "Asesora de Distribución y Diseño",
+      image: "/images/team/placeholder.jpg",
+      bio: "Profesionales del hogar comprometidos con la calidad. En Construcciones y Reformas CMC resolvemos cualquier problema de tu casa con rapidez, garantía y precios justos."
+    },
+    {
+      name: "Alejandro",
+      role: "Especialista en Pladur",
+      image: "/images/team/placeholder.jpg",
+      bio: "Profesionales del hogar comprometidos con la calidad. En Construcciones y Reformas CMC resolvemos cualquier problema de tu casa con rapidez, garantía y precios justos."
+    }
   ],
-
-  // === GALERÍA ===
   gallery: [
-    { src: "/images/gallery/local-fuera.webp", alt: "Fachada del Centro Estética CyM" },
-    { src: "/images/gallery/local-dentro.webp", alt: "Interior del centro - Recepción" },
-    { src: "/images/gallery/clinica-dentro1.webp", alt: "Sala de tratamientos" },
+    {
+      src: "/images/gallery/1.webp",
+      alt: "Construcciones y Reformas CMC - Imagen 1"
+    },
+    {
+      src: "/images/hero.webp",
+      alt: "Construcciones y Reformas CMC - Imagen 2"
+    },
+    {
+      src: "/images/gallery/3.webp",
+      alt: "Construcciones y Reformas CMC - Imagen 3"
+    },
+    {
+      src: "/images/gallery/4.webp",
+      alt: "Construcciones y Reformas CMC - Imagen 4"
+    },
+    {
+      src: "/images/gallery/5.webp",
+      alt: "Construcciones y Reformas CMC - Imagen 5"
+    },
+    {
+      src: "/images/gallery/6.webp",
+      alt: "Construcciones y Reformas CMC - Imagen 6"
+    },
+    {
+      src: "/images/gallery/7.webp",
+      alt: "Construcciones y Reformas CMC - Imagen 7"
+    },
+    {
+      src: "/images/gallery/8.webp",
+      alt: "Construcciones y Reformas CMC - Imagen 8"
+    }
   ],
-
-  // === FAQ ===
   faq: [
     {
-      question: "¿Cuánto dura la micropigmentación?",
-      answer: "La micropigmentación puede durar entre 1 y 3 años dependiendo del tipo de piel, cuidados posteriores y la zona tratada. Ofrecemos retoques para mantener el resultado óptimo.",
+      question: "¿Qué incluye una reforma integral con Construcciones y Reformas CMC?",
+      answer: "Nuestra reforma integral incluye todo: diseño y distribución con Ana, coordinación de todos los oficios (albañilería, fontanería, electricidad, carpintería, ventanas, pintura), materiales de calidad, gestión de permisos y limpieza final. Luis coordina personalmente a todos los profesionales y te asesora en cada decisión. Te entregamos tu hogar completamente terminado, llave en mano."
     },
     {
-      question: "¿Es doloroso el microblading de cejas?",
-      answer: "El procedimiento es prácticamente indoloro gracias a la aplicación de crema anestésica tópica. La mayoría de clientas describen la sensación como un ligero cosquilleo.",
+      question: "¿Cumplen con los plazos de la reforma?",
+      answer: "Sí, el cumplimiento de plazos es uno de nuestros compromisos principales. Desde el primer día acordamos contigo fechas realistas y nos esforzamos por cumplirlas. Nuestros clientes destacan en sus reseñas que cumplimos con los tiempos pactados desde el principio. Si surge algún imprevisto, te informamos inmediatamente y buscamos soluciones para minimizar cualquier retraso."
     },
     {
-      question: "¿Cuántas sesiones necesito para la depilación láser?",
-      answer: "Generalmente se necesitan entre 6 y 8 sesiones espaciadas cada 4-6 semanas para obtener resultados óptimos. El número exacto depende del tipo de piel y vello.",
+      question: "¿Qué pasa si surgen imprevistos durante la reforma?",
+      answer: "En Construcciones y Reformas CMC estamos acostumbrados a trabajar con casas antiguas donde pueden aparecer sorpresas. Luis es muy resolutivo y cuando surge un imprevisto lo resuelve con agilidad, aportando soluciones efectivas y prácticas. Te explicamos la situación, te proponemos alternativas y actuamos rápido para que tu reforma continúe sin problemas mayores."
     },
     {
-      question: "¿Qué cuidados necesito después de un tratamiento facial?",
-      answer: "Recomendamos evitar el sol directo, usar protección solar SPF50 y seguir la rutina de cuidados que te indicamos según tu tipo de piel.",
+      question: "¿Me ayudan a elegir materiales y distribución?",
+      answer: "Por supuesto. Ana te ayuda a decidir la distribución ideal según tus necesidades y el espacio disponible. Luis te asesora en la elección de todos los materiales: azulejos, suelos, puertas, sanitarios, grifería, pinturas y acabados. Te explicamos ventajas, calidades y precios para que tomes las mejores decisiones dentro de tu presupuesto."
     },
     {
-      question: "¿Ofrecéis tratamientos para novias?",
-      answer: "Sí, tenemos packs especiales para novias que incluyen tratamientos faciales, maquillaje de prueba y el día de la boda, manicura y más.",
+      question: "¿Coordinan ustedes a todos los profesionales?",
+      answer: "Sí, esa es una de nuestras grandes ventajas. Luis coordina personalmente a todos los profesionales que intervienen en tu reforma: fontanero, electricista, carpintero, especialista en ventanas, pladur y pintura. Tú solo tratas con nosotros y nosotros nos encargamos de que todo funcione perfectamente sincronizado. Esto evita retrasos, problemas y te da muchísima tranquilidad."
     },
     {
-      question: "¿Las extensiones de pestañas dañan mis pestañas naturales?",
-      answer: "No, cuando se aplican correctamente por profesionales cualificados, las extensiones no dañan las pestañas naturales. Usamos adhesivos de alta calidad y técnicas seguras.",
+      question: "¿Trabajan en casas antiguas con problemas estructurales?",
+      answer: "Sí, tenemos amplia experiencia en reformas integrales de casas antiguas. Sabemos que pueden aparecer problemas ocultos: humedades, instalaciones obsoletas, muros irregulares o sorpresas estructurales. Luis y su equipo están preparados para resolver estos imprevistos con soluciones técnicas efectivas. Varios de nuestros clientes destacan cómo resolvimos con éxito los desafíos de sus viviendas antiguas."
     },
     {
-      question: "¿Cuánto dura una sesión de tratamiento facial?",
-      answer: "Dependiendo del tratamiento, las sesiones duran entre 45 y 90 minutos. Incluimos tiempo para la consulta inicial y recomendaciones personalizadas.",
+      question: "¿Qué valoración tienen en Google?",
+      answer: "Construcciones y Reformas CMC tiene una valoración de 5 estrellas en Google con 40 reseñas de clientes reales. Nuestros clientes destacan nuestra seriedad, profesionalidad, cumplimiento de plazos, capacidad resolutiva ante imprevistos y el trato cercano y cariñoso de Luis. Nos recomiendan al 100% y muchos resaltan que el resultado final superó sus expectativas gracias a nuestras recomendaciones."
     },
     {
-      question: "¿Necesito cita previa?",
-      answer: "Sí, recomendamos siempre reservar cita previa para garantizar la disponibilidad y poder dedicarte el tiempo que mereces. Puedes reservar por teléfono o WhatsApp.",
-    },
+      question: "¿Siguen atendiendo después de terminar la reforma?",
+      answer: "Sí, en Construcciones y Reformas CMC el servicio no termina cuando entregamos la obra. Luis sigue atendiéndote una vez finalizada la reforma para cualquier duda, ajuste o pequeño detalle que necesites. Queremos que estés completamente satisfecho y que tu experiencia con nosotros sea excelente de principio a fin. Tu tranquilidad es nuestra prioridad."
+    }
   ],
-
-  // === SEO ===
   seo: {
-    titleTemplate: "%s | Centro Estética CyM - Belleza en Puertollano",
-    defaultTitle: "Centro Estética CyM | Tu Centro de Belleza en Puertollano",
-    defaultDescription: "Centro de estética en Puertollano especializado en micropigmentación, microblading, depilación láser y tratamientos faciales. Profesionales cualificados. Cita previa: 629 61 04 71.",
+    titleTemplate: "%s | Construcciones y Reformas CMC",
+    defaultTitle: "Reformas Integrales Alicante | Construcciones CMC",
+    defaultDescription: "Reformas integrales en Alicante. 5★ en Google con 40 reseñas. Luis y su equipo coordinan tu reforma completa: albañilería, fontanería, electricidad, pladur. Llama al 637 89 43 55",
     keywords: [
-      "centro estética Puertollano",
-      "micropigmentación Puertollano",
-      "microblading cejas Puertollano",
-      "depilación láser Puertollano",
-      "tratamientos faciales Puertollano",
-      "extensiones pestañas Puertollano",
-      "maquillaje profesional",
-      "manicura pedicura",
-      "tratamientos corporales",
-      "belleza Puertollano",
-      "Centro Estética CyM",
-      "estética Ciudad Real",
+      "reformas integrales Alicante",
+      "Construcciones y Reformas CMC",
+      "reformas Alicante",
+      "reforma integral vivienda Alicante",
+      "albañilería Alicante",
+      "fontanería Alicante",
+      "electricidad Alicante",
+      "pladur Alicante",
+      "reformas casas antiguas Alicante",
+      "reformas baños Alicante",
+      "empresa reformas Alicante",
+      "reformas llave en mano Alicante"
     ],
-    ogImage: "/og-image.jpg",
+    ogImage: "/og-image.jpg"
   },
-
-  // === LEGAL ===
   legal: {
-    companyName: "Centro Estética CyM",
+    companyName: "Construcciones y Reformas CMC",
     cif: "",
-    registeredAddress: "C. Numancia, 40, 13500 Puertollano, Ciudad Real",
+    registeredAddress: "C. la Merced, 6, 03600 Elda, Alicante, España, Alicante, Toledo"
   },
-
-  // === UI COPY (driven by clinic type) ===
-  heroHeadline: ["Tu Centro de", "Belleza", "en Puertollano"],
-  heroDescription: "Realza tu belleza natural con tratamientos de micropigmentación, microblading y estética avanzada. Profesionales cualificadas y tecnología de vanguardia.",
-  specialty: "Micropigmentación",
-  ctaLabel: "Realza tu Belleza",
-  ctaHeadline: "¿Lista para brillar?",
-  ctaDescription: "Da el primer paso hacia tu mejor versión. Pide tu cita ahora y nuestro equipo te asesorará de forma personalizada.",
-  statsLabel: "Clientas",
-  schemaType: "BeautySalon",
+  heroHeadline: [
+    "Tu Profesional del",
+    "Hogar",
+    "en Alicante"
+  ],
+  heroDescription: "En Construcciones y Reformas CMC realizamos reformas integrales llave en mano en Alicante. Luis y Ana te asesoran en cada decisión, desde la distribución hasta la elección de materiales. Coordinamos todos los oficios y cumplimos los plazos acordados. Con 5 estrellas en Google, transformamos tu casa en el hogar que siempre imaginaste.",
+  specialty: "Reformas Integrales",
+  ctaLabel: "Tu Hogar",
+  ctaHeadline: "¿Listo para transformar tu hogar?",
+  ctaDescription: "Contacta ahora con Luis y su equipo. Te asesoramos sin compromiso y te damos un presupuesto detallado para tu reforma. Cumplimos plazos y garantizamos resultados.",
+  statsLabel: "Trabajos",
+  schemaType: "HomeAndConstructionBusiness",
   sectionCopy: {
     servicesLabel: "Nuestros Servicios",
-    servicesTitle: "Tratamientos especializados",
-    servicesDescription: "Técnicas avanzadas de estética y belleza para realzar tu imagen y cuidar de ti.",
+    servicesTitle: "Lo que hacemos por ti",
+    servicesDescription: "Soluciones profesionales para tu vehículo y hogar con garantía y precios transparentes.",
     processLabel: "Cómo Trabajamos",
-    processTitle: "Tu camino hacia la belleza en 4 pasos",
-    processDescription: "Un proceso simple y transparente diseñado para tu comodidad.",
+    processTitle: "Tu presupuesto en 4 pasos",
+    processDescription: "Un proceso claro y transparente para tu tranquilidad.",
     whyUsLabel: "Por Qué Elegirnos",
-    whyUsTitle: "Tu belleza, nuestra pasión",
-    whyUsDescription: "Combinamos experiencia, las mejores técnicas y un trato personalizado para realzar tu belleza natural.",
+    whyUsTitle: "Confianza y profesionalidad",
+    whyUsDescription: "Profesionales certificados, precios sin sorpresas y garantía en todos nuestros trabajos.",
     reviewsLabel: "Opiniones",
-    reviewsTitle: "Lo que dicen nuestras clientas",
-    galleryLabel: "Instalaciones",
-    galleryTitle: "Conoce nuestro centro",
-    galleryDescription: "Un espacio diseñado para tu bienestar y relajación",
+    reviewsTitle: "Lo que dicen nuestros clientes",
+    galleryLabel: "Trabajos",
+    galleryTitle: "Nuestros trabajos realizados",
+    galleryDescription: "Ejemplos de trabajos que hemos realizado para nuestros clientes",
     faqLabel: "FAQ",
     faqTitle: "Preguntas frecuentes",
-    faqDescription: "Resolvemos las dudas más comunes de nuestras clientas.",
+    faqDescription: "Resolvemos las dudas más comunes de nuestros clientes.",
     locationLabel: "Ubicación",
     locationTitle: "Cómo llegar",
     teamLabel: "Nuestro Equipo",
-    teamTitle: "Profesionales especializadas",
-    teamDescription: "Experiencia y pasión al servicio de tu belleza",
-  },
+    teamTitle: "Profesionales cualificados",
+    teamDescription: "Experiencia y compromiso al servicio de nuestros clientes"
+  }
 }
 
 export type Clinic = typeof clinic
